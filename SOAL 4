@@ -1,0 +1,25 @@
+# ULANGAN MID
+# Mata Kuliah: Algoritma dan Pemrograman
+# Nama: Arya Maulana Sari
+# NIM: 22615057
+# Kelas: B
+
+print("=== ANTREAN KONSULTASI MAHASISWA ===")
+antrean = ["Andi", "Budi", "Citra"]
+nama_baru = "Dinda"
+nama_prioritas = "Eko"
+
+antrean.append(nama_baru)
+
+# Menyisipkan nama prioritas di depan antrean
+antrean.insert(0, nama_prioritas)
+
+# Melayani dan mengeluarkan orang pertama
+dilayani = antrean.pop(0)
+
+# Menampilkan hasil antrean
+print("\n=== HASIL ANTREAN ===")
+print(f"{'Nama yang dilayani':<22}: {dilayani}")
+print(f"{'Sisa antrean':<22}: {antrean}")
+print(f"{'Jumlah orang tersisa':<22}: {len(antrean)}")
+print(f"{'Dua nama terdepan':<22}: {antrean[:2]}")

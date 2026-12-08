@@ -1,0 +1,41 @@
+# ULANGAN MID
+# Mata Kuliah: Algoritma dan Pemrograman
+# Nama: Arya Maulana Sari
+# NIM: 22615057
+# Kelas: B
+
+print("=== NOTA PEMBELIAN PAKET PRAKTIKUM ===")
+
+# Input data produk
+nama = input("Masukkan nama paket: ")
+harga = float(input("Masukkan harga paket: "))
+jumlah = int(input("Masukkan jumlah pembelian: "))
+
+# Menyimpan nama dan harga dalam tuple
+produk = (nama, harga)
+
+# Mengambil data dari tuple
+nama_paket = produk[0]
+harga_paket = produk[1]
+
+# Menghitung subtotal
+subtotal = harga_paket * jumlah
+
+# Menghitung diskon
+if subtotal >= 150000:
+    diskon = 0.10 * subtotal
+else:
+    diskon = 0
+
+# Menghitung total pembayaran
+bayar = subtotal - diskon
+
+# Menampilkan nota pembelian
+print("\n========== NOTA PEMBELIAN ==========")
+print(f"{'Nama Paket':<15}: {nama_paket}")
+print(f"{'Jumlah':<15}: {jumlah:>10}")
+print(f"{'Harga':<15}: Rp{harga_paket:>12,.2f}")
+print(f"{'Subtotal':<15}: Rp{subtotal:>12,.2f}")
+print(f"{'Diskon':<15}: Rp{diskon:>12,.2f}")
+print(f"{'Total Bayar':<15}: Rp{bayar:>12,.2f}")
+print("====================================")

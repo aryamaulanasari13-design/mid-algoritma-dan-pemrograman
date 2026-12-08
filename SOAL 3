@@ -1,0 +1,36 @@
+# ULANGAN MID
+# Mata Kuliah: Algoritma dan Pemrograman
+# Nama: Arya Maulana Sari
+# NIM: 22615057
+# Kelas: B
+
+print("=== REKAP NILAI PRAKTIKUM ===")
+
+# Input data nilai mahasiswa (Uji A)
+data = [
+    ("Ayu", 80, 90),
+    ("Budi", 75, 85),
+    ("Citra", 90, 88)
+]
+
+# Inisialisasi total
+total = 0
+
+# Menampilkan judul tabel
+print("\n" + "=" * 58)
+print(f"{'Nama':<12}{'Tugas':>10}{'Kuis':>10}{'Nilai Akhir':>16}")
+print("=" * 58)
+
+# Memproses data menggunakan perulangan
+for nama, tugas, kuis in data:
+    akhir = (0.60 * tugas) + (0.40 * kuis)
+    total = total + akhir
+
+    print(f"{nama:<12}{tugas:>10.2f}{kuis:>10.2f}{akhir:>16.2f}")
+
+# Menghitung rata-rata kelas
+rata = total / len(data)
+
+print("=" * 58)
+print(f"{'Rata-rata nilai akhir kelas':<32}{rata:>16.2f}")
+print("=" * 58)

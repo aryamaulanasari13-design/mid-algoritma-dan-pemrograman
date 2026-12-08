@@ -1,0 +1,30 @@
+# ULANGAN MID
+# Mata Kuliah: Algoritma dan Pemrograman
+# Nama: Arya Maulana Sari
+# NIM: 22615057
+# Kelas: B
+
+print("=== ARSIP PESERTA PRAKTIKUM ===")
+
+# Data peserta (Uji A)
+peserta_awal = ["Ayu", "Budi", "Citra"]
+peserta_baru = "Dinda"
+
+# Menyusun teks awal, satu nama per baris
+teks_awal = "\n".join(peserta_awal) + "\n"
+
+# Menulis tiga nama awal menggunakan mode w
+with open("peserta_praktikum.txt", "w", encoding="utf-8") as file:
+    file.write(teks_awal)
+
+# Menambahkan satu nama menggunakan mode a
+with open("peserta_praktikum.txt", "a", encoding="utf-8") as file:
+    file.write(peserta_baru + "\n")
+
+# Membaca seluruh isi file menggunakan mode r
+with open("peserta_praktikum.txt", "r", encoding="utf-8") as file:
+    hasil = file.read()
+
+# Menampilkan isi file
+print("\n=== DAFTAR PESERTA PRAKTIKUM ===")
+print(hasil)

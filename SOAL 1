@@ -1,0 +1,22 @@
+# ULANGAN MID
+# Mata Kuliah: Algoritma dan Pemrograman
+# Nama: Arya Maulana Sari
+# NIM: 22615057
+# Kelas: B
+
+print("=== KARTU PESERTA PRAKTIKUM ===")
+
+nama = input("Masukkan nama: ")
+nim = input("Masukkan NIM: ")
+kelas = input("Masukkan kelas: ")
+
+nama = nama.strip().title()
+kelas = kelas.strip().upper()
+
+kode = kelas + "-" + nim[-3:]
+
+print("\n=== HASIL KARTU PESERTA ===")
+print("Nama  :", nama)
+print("NIM   :", nim)
+print("Kelas :", kelas)
+print("Kode  :", kode)
